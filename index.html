@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Droplet Backstop · Bitcoin is the backstop of the agent economy</title>
+<meta name="claude:search" content="Droplet Backstop is a one-page product site for a Bitcoin-backed identity for AI agents, shown as in development. The reader scrolls through the problem, the idea, why Bitcoin, where it matters, principles and project status, and can switch between English and Chinese. It looks like an engraved bond certificate: ivory paper, dark green ink, moving banknote-style line patterns and one amber seal. A landing page or product teaser.">
+<meta name="description" content="Backstop puts real Bitcoin behind an AI agent's word. A Droplet Labs project, in development.">
+<meta name="theme-color" content="#F3EEE2">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Droplet Backstop">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11.5" cy="16" r="7.5" fill="#D9822B"/><rect x="21" y="4" width="5.5" height="24" fill="currentColor"/></svg>
+    <span class="brand-name">Backstop</span>
+    <span class="brand-by" data-t="nav.by"></span>
+  </a>
+  <nav class="nav-links" data-list="nav.links" data-kind="nav" aria-label="Sections"></nav>
+  <div class="nav-right">
+    <a class="pill" href="#status"><i class="dot"></i><span data-t="nav.status"></span></a>
+    <button class="lang" id="lang" type="button" data-t="nav.lang"></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-art" aria-hidden="true">
+      <canvas data-g="hero"></canvas>
+      <svg class="ring" id="ring" viewBox="0 0 1000 1000">
+        <defs><path id="ringPath" d="M500,500 m-172,0 a172,172 0 1,1 344,0 a172,172 0 1,1 -344,0"/></defs>
+        <text><textPath href="#ringPath" textLength="1068" lengthAdjust="spacing">BITCOIN IS THE BACKSTOP OF THE AGENT ECONOMY  ·  IN DEVELOPMENT  ·</textPath></text>
+      </svg>
+    </div>
+    <div class="wrap hero-in">
+      <p class="kicker"><i class="dot"></i><span data-t="hero.kicker"></span><span class="sep">/</span><span data-t="nav.status"></span></p>
+      <h1 class="display" id="heroTitle"></h1>
+      <p class="hero-alt" data-t="hero.alt"></p>
+      <p class="lede rv" style="--d:.5s" data-t="hero.lede"></p>
+      <div class="hero-actions rv" style="--d:.65s">
+        <a class="btn" href="#idea"><span data-t="hero.cta"></span><i class="arr" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="wrap hero-foot rv" style="--d:.8s">
+      <ol class="terms" data-list="hero.foot" data-kind="terms"></ol>
+      <a class="scroll" href="#gap"><span data-t="hero.scroll"></span><i aria-hidden="true"></i></a>
+    </div>
+  </section>
+
+  <canvas class="ribbon" data-g="ribbon" aria-hidden="true"></canvas>
+
+  <!-- 01 The gap -->
+  <section class="sec" id="gap">
+    <div class="wrap sec-grid">
+      <div class="sec-tag rv"><span class="n">01</span><span class="l" data-t="gap.label"></span></div>
+      <div>
+        <h2 class="display statement rv" data-t="gap.title"></h2>
+        <p class="body rv" style="--d:.1s" data-t="gap.body"></p>
+        <div class="cols" data-list="gap.items" data-kind="cols"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 The idea -->
+  <section class="sec tint" id="idea">
+    <div class="wrap sec-grid">
+      <div class="sec-tag rv"><span class="n">02</span><span class="l" data-t="idea.label"></span></div>
+      <div>
+        <h2 class="display statement rv" data-t="idea.title"></h2>
+        <p class="body rv" style="--d:.1s" data-t="idea.body"></p>
+        <div class="pillars" data-list="idea.items" data-kind="pillars"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 One number -->
+  <section class="sec" id="number">
+    <div class="wrap sec-grid">
+      <div class="sec-tag rv"><span class="n">03</span><span class="l" data-t="number.label"></span></div>
+      <div class="number">
+        <div>
+          <h2 class="display statement rv" data-t="number.title"></h2>
+          <p class="body rv" style="--d:.1s" data-t="number.body"></p>
+        </div>
+        <div class="cert-wrap rv" style="--d:.15s" id="certWrap">
+          <article class="cert" id="cert">
+            <canvas class="cert-wm" data-g="wm" aria-hidden="true"></canvas>
+            <header class="cert-top">
+              <span class="cert-brand">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11.5" cy="16" r="7.5" fill="#D9822B"/><rect x="21" y="4" width="5.5" height="24" fill="currentColor"/></svg>
+                <span>Backstop</span>
+              </span>
+              <span class="cert-tag" data-t="number.card.tag"></span>
+            </header>
+            <p class="cert-agent" data-t="number.card.agent"></p>
+            <p class="cert-label" data-t="number.card.label"></p>
+            <p class="cert-value display"><span class="cur">$</span><span id="certValue">60,000</span></p>
+            <dl class="cert-rows" data-list="number.card.rows" data-kind="dl"></dl>
+            <canvas class="cert-ribbon" data-g="ribbon-s" aria-hidden="true"></canvas>
+            <p class="cert-foot" data-t="number.card.foot"></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Why Bitcoin -->
+  <section class="sec dark" id="why">
+    <div class="dark-art" aria-hidden="true"><canvas data-g="night"></canvas></div>
+    <div class="wrap sec-grid">
+      <div class="sec-tag rv"><span class="n">04</span><span class="l" data-t="why.label"></span></div>
+      <div>
+        <h2 class="display statement rv" data-t="why.title"></h2>
+        <p class="body rv" style="--d:.1s" data-t="why.body"></p>
+        <div class="cols" data-list="why.items" data-kind="cols"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 Where it matters -->
+  <section class="sec" id="where">
+    <div class="wrap sec-grid">
+      <div class="sec-tag rv"><span class="n">05</span><span class="l" data-t="where.label"></span></div>
+      <div>
+        <h2 class="display statement rv" data-t="where.title"></h2>
+        <p class="body rv" style="--d:.1s" data-t="where.body"></p>
+        <div class="rows" data-list="where.items" data-kind="rows"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 Principles -->
+  <section class="sec tint" id="open">
+    <div class="wrap sec-grid">
+      <div class="sec-tag rv"><span class="n">06</span><span class="l" data-t="open.label"></span></div>
+      <div>
+        <h2 class="display statement rv" data-t="open.title"></h2>
+        <div class="cols" data-list="open.items" data-kind="cols"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 Status -->
+  <section class="sec status" id="status">
+    <div class="wrap">
+      <div class="panel rv">
+        <p class="kicker"><i class="dot"></i><span>07</span><span class="sep">/</span><span data-t="status.label"></span></p>
+        <h2 class="display status-title" data-t="status.title"></h2>
+        <p class="body" data-t="status.body"></p>
+        <ol class="stages" data-list="status.stages" data-kind="stages"></ol>
+        <div class="status-end">
+          <p class="notice" data-t="status.notice"></p>
+          <div class="contact">
+            <a class="btn" id="mailBtn" href="mailto:support@dropletlabs.xyz"><span data-t="status.cta"></span><i class="arr" aria-hidden="true"></i></a>
+            <span class="mail-text" data-t="status.mail"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <canvas class="ribbon night" data-g="ribbon-n" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="display foot-line" data-t="foot.line"></p>
+      <a class="foot-logo" href="https://dropletlabs.xyz" target="_blank" rel="noopener">
+        <span data-t="foot.by"></span>
+        <img src="assets/logo-horizontal-dark-t.png" alt="Droplet Labs" width="1422" height="314">
+      </a>
+    </div>
+    <div class="foot-bot">
+      <span data-t="foot.rights"></span>
+      <a href="https://dropletlabs.xyz" target="_blank" rel="noopener" data-t="foot.site"></a>
+      <a href="#top" data-t="foot.top"></a>
+    </div>
+  </div>
+</footer>
+
+<script src="content.js"></script>
+<script src="js/guilloche.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
