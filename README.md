@@ -20,4 +20,4 @@ Notes
 - `?static` freezes all motion (used for full-page screenshots).
 - Fonts load from Google Fonts: Instrument Serif, Outfit, JetBrains Mono; Noto Serif SC / Noto Sans SC only for Chinese.
 - The certificate card is an illustration with example numbers. Keep the "Illustration" tag on it.
-- Not deployed. The status section says "In development" and that nothing on the page is an offer of a financial product.
+- Live at https://dropletlabs-xyz.github.io/droplet-backstop/ (GitHub Pages, branch `main`). The status section says "In development" and that nothing on the page is an offer of a financial product.
